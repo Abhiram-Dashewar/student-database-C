@@ -41,7 +41,7 @@ The program supports student record entry, viewing, and updates for multiple bra
 git clone https://github.com/Abhiram-Dashewar/student-database-C
 cd student-database-C
 gcc student_database.c
-.\\a.exe
+.\a.exe
 ```
 
 ---
